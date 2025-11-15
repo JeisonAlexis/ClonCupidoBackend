@@ -7,7 +7,7 @@ __pycache__/
 *.so
 
 # Distribution / packaging
-apps/auth_app/migrations
+#apps/auth_app/migrations
 .Python
 build/
 develop-eggs/
