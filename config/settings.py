@@ -4,6 +4,10 @@ import os
 import dj_database_url
 from dotenv import load_dotenv
 
+MEDIA_URL = "/media/"
+
+
+
 # -------------------------
 # Load environment variables
 # -------------------------
